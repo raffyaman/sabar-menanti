@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+  --cream-bg: #f3f2f0;
+  --brown-text: #525050;
+  --maroon: #ae474d;
+  --tan: #ba8d57;
+  --light-gray: #c1bebc;
+  --mauve: #d2aaad;
+  --footer-bg: #3d3d3d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--brown-text);
+  background: var(--cream-bg);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.script-font {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 300;
+}
+
+.pattern-border {
+  background-image: url('https://ext.same-assets.com/1147374068/590898688.svg');
+  background-repeat: repeat-x;
+  height: 40px;
+  background-size: auto 40px;
+}
+
+.watercolor-bg {
+  background: linear-gradient(135deg, rgba(186, 141, 87, 0.1) 0%, rgba(210, 170, 173, 0.15) 50%, rgba(174, 71, 77, 0.1) 100%);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
